@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kangdar.app/sitemap.xml
